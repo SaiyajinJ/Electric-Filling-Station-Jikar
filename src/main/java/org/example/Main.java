@@ -6,6 +6,7 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("E-Filling Station Management");
 
+        //Main Klasse zum ausführen
 
         InfrastructureManager infraManager = new InfrastructureManager();
         CustomerManager customerManager = new CustomerManager();
